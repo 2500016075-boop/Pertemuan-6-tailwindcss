@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Akbar Ramadhan</title>
+
+  <!-- Google Fonts: Cinzel (Medieval Heading) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            medieval: ['"Cinzel"', 'serif'],
+          },
+          colors: {
+            'brand-dark': '#18181B',      // Abu kehitaman (Medieval Iron Charcoal)
+            'brand-surface': '#27272A',   // Abu baja untuk kartu & panel
+            'brand-primary': '#EA580C',   // Oranye bara api (Ember Orange)
+            'brand-secondary': '#D97706', // Emas ksatria (Medieval Gold)
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="font-sans text-base text-zinc-300 bg-brand-dark antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="bg-white sticky top-0 z-50 border-b border-zinc-200 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="font-medieval text-lg font-bold text-brand-dark hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded transition-colors">
+        Akbar Ramadhan
+      </a>
+
+      <!-- Menu desktop -->
+      <ul class="hidden md:flex items-center gap-8">
+        <li><a href="#home" class="text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark transition-colors">Home</a></li>
+        <li><a href="#tentang" class="text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark transition-colors">Tentang</a></li>
+        <li><a href="#proyek" class="text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark transition-colors">Proyek</a></li>
+        <li><a href="#kontak" class="text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark transition-colors">Kontak</a></li>
+      </ul>
+
+      <!-- Tombol hamburger (mobile) -->
+      <button id="menu-btn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu"
+        class="md:hidden p-2 rounded text-brand-dark hover:bg-zinc-100 focus:outline-none focus:ring-2 focus:ring-brand-primary active:bg-zinc-200 transition-colors">
+        <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M6 18L18 6" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Menu mobile -->
+    <ul id="mobile-menu" class="hidden md:hidden bg-white border-t border-zinc-200 px-6 py-3 space-y-1">
+      <li><a href="#home" class="block py-2 text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark">Home</a></li>
+      <li><a href="#tentang" class="block py-2 text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark">Tentang</a></li>
+      <li><a href="#proyek" class="block py-2 text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark">Proyek</a></li>
+      <li><a href="#kontak" class="block py-2 text-zinc-600 hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded active:text-brand-dark">Kontak</a></li>
+    </ul>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="relative bg-brand-dark text-white scroll-mt-16 overflow-hidden border-b border-zinc-800">
+      <!-- Video Background -->
+      <video 
+        autoplay 
+        loop 
+        muted 
+        playsinline 
+        class="absolute inset-0 w-full h-full object-cover opacity-70"
+      >
+        <source src="video.praktikum.mp4" type="video/mp4" />
+      </video>
+
+      <!-- Lapisan Gradient Gelap Hangat -->
+      <div class="absolute inset-0 bg-gradient-to-b from-brand-dark/70 via-zinc-900/40 to-brand-dark"></div>
+
+      <!-- Konten Utama -->
+      <div class="relative z-10 max-w-6xl mx-auto px-6 py-20 md:py-28 flex flex-col items-center text-center">
+        <div class="w-44 h-44 md:w-56 md:h-56 rounded-full overflow-hidden ring-4 ring-amber-500/40 shadow-2xl">
+          <img 
+            src="tw b praktikum.jpeg" 
+            alt="Foto Profil Akbar Ramadhan" 
+            class="w-full h-full object-cover object-bottom scale-125"
+          />
+        </div>
+        <h1 class="mt-8 font-medieval text-4xl md:text-5xl font-bold tracking-wider text-amber-50 drop-shadow-md">Akbar Ramadhan</h1>
+        <p class="mt-4 text-lg md:text-xl text-amber-200/90 drop-shadow">Front-End Developer | UI Designer</p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="#proyek"
+            class="px-6 py-3 rounded-lg bg-brand-primary font-semibold text-white hover:bg-orange-500 hover:scale-105 focus:outline-none focus:ring-4 focus:ring-brand-primary/50 active:scale-95 transition shadow-lg">
+            Lihat Proyek
+          </a>
+          <a href="#kontak"
+            class="px-6 py-3 rounded-lg border border-zinc-500 bg-brand-dark/60 backdrop-blur-sm font-semibold text-white hover:bg-zinc-800 hover:border-amber-400 hover:scale-105 focus:outline-none focus:ring-4 focus:ring-amber-400/30 active:scale-95 transition">
+            Hubungi Saya
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TENTANG ===================== -->
+    <section id="tentang" class="bg-brand-surface/50 border-b border-zinc-800 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="font-medieval text-2xl md:text-3xl font-bold tracking-wide text-amber-50">Tentang Saya</h2>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-12">
+          <!-- Kolom kiri: bio -->
+          <div class="space-y-4 leading-relaxed text-zinc-300">
+            <p>
+              Halo, saya mahasiswa yang tertarik pada pengembangan web dan desain antarmuka.
+              Saya suka mengubah desain menjadi halaman yang rapi, cepat, dan nyaman dipakai.
+            </p>
+            <p>
+              Saya belajar membangun web lewat proyek kecil dan tugas kuliah. Dari situ, saya terbiasa menyusun struktur dan tampilan menggunakan HTML, CSS, dan Tailwind CSS, serta mengolah logika dasar dengan Python dan mengelola kode memakai Git.
+            </p>
+            <p>
+              Di luar kode, saya menikmati eksplorasi tata letak, tipografi, dan ide-ide baru
+              untuk membuat tampilan yang sederhana tapi tetap berkesan.
+            </p>
+          </div>
+
+          <!-- Kolom kanan: skills -->
+          <div>
+            <h3 class="text-lg font-semibold text-amber-50">Keahlian</h3>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <span class="px-4 py-2 rounded-full bg-brand-secondary/15 border border-brand-secondary/30 text-amber-300 text-sm font-medium hover:bg-brand-secondary hover:text-white transition-colors cursor-default">HTML</span>
+              <span class="px-4 py-2 rounded-full bg-brand-secondary/15 border border-brand-secondary/30 text-amber-300 text-sm font-medium hover:bg-brand-secondary hover:text-white transition-colors cursor-default">CSS</span>
+              <span class="px-4 py-2 rounded-full bg-brand-secondary/15 border border-brand-secondary/30 text-amber-300 text-sm font-medium hover:bg-brand-secondary hover:text-white transition-colors cursor-default">Valorant</span>
+              <span class="px-4 py-2 rounded-full bg-brand-secondary/15 border border-brand-secondary/30 text-amber-300 text-sm font-medium hover:bg-brand-secondary hover:text-white transition-colors cursor-default">Tailwind CSS</span>
+              <span class="px-4 py-2 rounded-full bg-brand-secondary/15 border border-brand-secondary/30 text-amber-300 text-sm font-medium hover:bg-brand-secondary hover:text-white transition-colors cursor-default">Python</span>
+              <span class="px-4 py-2 rounded-full bg-brand-secondary/15 border border-brand-secondary/30 text-amber-300 text-sm font-medium hover:bg-brand-secondary hover:text-white transition-colors cursor-default">Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROYEK ===================== -->
+    <section id="proyek" class="bg-brand-dark scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="font-medieval text-2xl md:text-3xl font-bold tracking-wide text-amber-50">Proyek</h2>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- Kartu 1 -->
+          <article class="bg-brand-surface border border-zinc-700/80 rounded-xl overflow-hidden shadow-lg hover:border-brand-primary/60 hover:-translate-y-1 transition duration-200">
+            <img src="unlock.png" alt="Landing Page Kopi Lokal Locked" class="aspect-video w-full object-cover border-b border-zinc-700/60" />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-amber-50">Landing Page Kopi Lokal</h3>
+              <p class="mt-2 text-sm leading-relaxed text-zinc-400">Halaman promosi untuk kedai kopi dengan tata letak responsif dan galeri menu.</p>
+              <a href="#kontak" class="mt-5 inline-block px-4 py-2 rounded-lg bg-brand-primary text-white text-sm font-medium hover:bg-orange-500 focus:outline-none focus:ring-4 focus:ring-brand-primary/40 active:scale-95 transition">Lihat Detail</a>
+            </div>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article class="bg-brand-surface border border-zinc-700/80 rounded-xl overflow-hidden shadow-lg hover:border-brand-primary/60 hover:-translate-y-1 transition duration-200">
+            <img src="unlock.png" alt="Dashboard Catatan Keuangan Locked" class="aspect-video w-full object-cover border-b border-zinc-700/60" />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-amber-50">Dashboard Catatan Keuangan</h3>
+              <p class="mt-2 text-sm leading-relaxed text-zinc-400">Antarmuka untuk mencatat pemasukan dan pengeluaran harian dengan ringkasan visual.</p>
+              <a href="#kontak" class="mt-5 inline-block px-4 py-2 rounded-lg bg-brand-primary text-white text-sm font-medium hover:bg-orange-500 focus:outline-none focus:ring-4 focus:ring-brand-primary/40 active:scale-95 transition">Lihat Detail</a>
+            </div>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article class="bg-brand-surface border border-zinc-700/80 rounded-xl overflow-hidden shadow-lg hover:border-brand-primary/60 hover:-translate-y-1 transition duration-200">
+            <img src="unlock.png" alt="Desain Aplikasi Mobile Locked" class="aspect-video w-full object-cover border-b border-zinc-700/60" />
+            <div class="p-6">
+              <h3 class="text-lg font-semibold text-amber-50">Desain Aplikasi Mobile</h3>
+              <p class="mt-2 text-sm leading-relaxed text-zinc-400">Prototipe aplikasi pengingat tugas kuliah yang dirancang di Figma.</p>
+              <a href="#kontak" class="mt-5 inline-block px-4 py-2 rounded-lg bg-brand-primary text-white text-sm font-medium hover:bg-orange-500 focus:outline-none focus:ring-4 focus:ring-brand-primary/40 active:scale-95 transition">Lihat Detail</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER / KONTAK ===================== -->
+  <footer id="kontak" class="bg-zinc-950 text-zinc-400 border-t border-zinc-800 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Kolom 1: kontak -->
+      <div>
+        <h3 class="font-medieval text-amber-50 font-semibold text-lg">Kontak</h3>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li>Email: akbarramadhan18new@email.com</li>
+          <li>
+            WhatsApp: 
+            <a href="https://wa.me/6289687587986" target="_blank" rel="noopener noreferrer" 
+               class="text-zinc-300 hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white underline underline-offset-4 transition-colors">
+              +62 896-8758-7986
+            </a>
+          </li>
+          <li>Lokasi: Yogyakarta, Indonesia</li>
+        </ul>
+      </div>
+
+      <!-- Kolom 2: navigasi cepat -->
+      <div>
+        <h3 class="font-medieval text-amber-50 font-semibold text-lg">Navigasi</h3>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li><a href="#home" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white transition-colors">Home</a></li>
+          <li><a href="#tentang" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white transition-colors">Tentang</a></li>
+          <li><a href="#proyek" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white transition-colors">Proyek</a></li>
+          <li><a href="#kontak" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white transition-colors">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: media sosial -->
+      <div>
+        <h3 class="font-medieval text-amber-50 font-semibold text-lg">Media Sosial</h3>
+        <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a href="https://github.com/2500016075-boop" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white transition-colors">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/akbar-ramadhan-b01a63346" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white transition-colors">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/chrishemsworth?gwpx=MXBzcG8ydWptOHJneA==" target="_blank" rel="noopener noreferrer" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-white transition-colors">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-zinc-800/80 py-6 text-center text-xs text-zinc-500">
+      &copy; 2026 Akbar Ramadhan. Dibuat dengan Tailwind CSS.
+    </div>
+  </footer>
+
+  <!-- JavaScript: toggle menu hamburger -->
+  <script>
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      iconOpen.classList.toggle('hidden', open);
+      iconClose.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', open);
+    }
+
+    btn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  </script>
+</body>
+</html>
